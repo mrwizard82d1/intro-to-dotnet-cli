@@ -1,0 +1,30 @@
+# Notes on using `dotnet`
+
+## Create a new solution
+
+- Navigate to parent directory
+- Create directory for project
+- `dotnet new sln`
+
+## Create a Visual Studio .gitignore filea
+
+- `dotnet new gitignore`
+
+Also `dotnet new .gitignore`
+
+The help refers to a template type, but the "Template options:" section 
+reports "(No options)"
+
+NOTE: this command adds a Visual Studio / JetBrains .gitignore file in 
+the **parent** directory of the directory in which the command was run.
+
+## Getting help
+
+Execute the `dotnet` command with the --help` option. For example,
+
+`dotnet new --help`
+
+The presenter using `-h`. I'm uncertain if this form is still available 
+(or is available on a Mac).
+
+
