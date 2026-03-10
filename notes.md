@@ -42,3 +42,8 @@ same name as the **current directory**.
 If you want to create this application inside a source folder (`src`), use
 `dotnet new console -o src/DemoApp` (my choice)
 
+## Add newly created project to solution
+
+- `dotnet sln add src/DemoApp`
+
+
