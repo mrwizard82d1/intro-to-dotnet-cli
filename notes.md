@@ -35,3 +35,10 @@ The presenter using `-h`. I'm uncertain if this form is still available
 Since we did not specify a directory, this will create a solution with the 
 same name as the **current directory**. 
 
+## Create a console application
+
+- `dotnet new console -o DemoApp`
+
+If you want to create this application inside a source folder (`src`), use
+`dotnet new console -o src/DemoApp` (my choice)
+
