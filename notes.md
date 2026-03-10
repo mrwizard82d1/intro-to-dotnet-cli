@@ -27,4 +27,11 @@ Execute the `dotnet` command with the --help` option. For example,
 The presenter using `-h`. I'm uncertain if this form is still available 
 (or is available on a Mac).
 
+## Create a new solution file
+
+- `cd CliDemo` (if not in this directory already)
+- `dotnet new sln` 
+
+Since we did not specify a directory, this will create a solution with the 
+same name as the **current directory**. 
 
